@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Minimal capability set for the OpenFinite main window. Network access lives in Rust, and native integrations are invoked from Rust, so no plugin IPC permissions are granted.",
+  "windows": ["main"],
+  "permissions": ["core:default"]
+}

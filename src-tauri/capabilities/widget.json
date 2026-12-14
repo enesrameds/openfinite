@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "widget",
+  "description": "Capabilities for the frameless desktop widget: core window access plus dragging by its header.",
+  "windows": ["widget"],
+  "permissions": ["core:default", "core:window:allow-start-dragging"]
+}

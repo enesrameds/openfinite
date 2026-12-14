@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B0A0F"/>
+      <stop offset="0.55" stop-color="#0E0B15"/>
+      <stop offset="1" stop-color="#09080D"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1000 90) rotate(135) scale(430)">
+      <stop stop-color="#8B5CF6" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(120 330) rotate(-45) scale(380)">
+      <stop stop-color="#D946EF" stop-opacity="0.13"/>
+      <stop offset="1" stop-color="#D946EF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mark" x1="920" y1="86" x2="1120" y2="270" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#C4B5FD"/>
+      <stop offset="0.5" stop-color="#A78BFA"/>
+      <stop offset="1" stop-color="#7C3AED"/>
+    </linearGradient>
+    <linearGradient id="pill" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#FFFFFF" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1280" y2="0">
+      <stop stop-color="#A78BFA" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#A78BFA" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#A78BFA" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#FFFFFF" fill-opacity="0.055"/>
+    </pattern>
+  </defs>
+
+  <rect width="1280" height="360" fill="url(#bg)"/>
+  <rect width="1280" height="360" fill="url(#dots)"/>
+  <rect width="1280" height="360" fill="url(#glowA)"/>
+  <rect width="1280" height="360" fill="url(#glowB)"/>
+  <path d="M0 1H1280" stroke="url(#line)"/>
+
+  <g transform="translate(72 66)">
+    <g transform="translate(0 0)">
+      <rect x="0" y="0" width="26" height="26" rx="8" fill="#A78BFA" fill-opacity="0.12" stroke="#A78BFA" stroke-opacity="0.45"/>
+      <path d="M6 13C9.3 13 10.6 7.5 13.5 7.5C16.4 7.5 17.5 10 17.5 13C17.5 16 16.4 18.5 13.5 18.5C10.6 18.5 9.3 13 6 13Z" stroke="#C4B5FD" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="38" y="18" fill="#E9E4FF" font-family="Segoe UI, Inter, sans-serif" font-size="12" font-weight="600" letter-spacing="4.5">OPENFINITE</text>
+
+    <text x="0" y="92" fill="#FAFAFA" font-family="Segoe UI Variable Display, Segoe UI, Inter, sans-serif" font-size="48" font-weight="650" letter-spacing="-1.6">Model intelligence</text>
+    <text x="0" y="142" fill="#FAFAFA" font-family="Segoe UI Variable Display, Segoe UI, Inter, sans-serif" font-size="48" font-weight="650" letter-spacing="-1.6">for OpenCode Go.</text>
+    <text x="0" y="180" fill="#A1A1AA" font-family="Segoe UI, Inter, sans-serif" font-size="15" font-weight="400">Discover what is free, what is unlimited, and what changed - without guessing.</text>
+
+    <g transform="translate(0 216)">
+      <g>
+        <rect width="90" height="30" rx="15" fill="url(#pill)" stroke="#FFFFFF" stroke-opacity="0.1"/>
+        <text x="45" y="19.5" text-anchor="middle" fill="#C4B5FD" font-family="Segoe UI, Inter, sans-serif" font-size="11" font-weight="600">Tauri 2</text>
+      </g>
+      <g transform="translate(102 0)">
+        <rect width="76" height="30" rx="15" fill="url(#pill)" stroke="#FFFFFF" stroke-opacity="0.1"/>
+        <text x="38" y="19.5" text-anchor="middle" fill="#E4E4E7" font-family="Segoe UI, Inter, sans-serif" font-size="11" font-weight="600">Rust</text>
+      </g>
+      <g transform="translate(190 0)">
+        <rect width="86" height="30" rx="15" fill="url(#pill)" stroke="#FFFFFF" stroke-opacity="0.1"/>
+        <text x="43" y="19.5" text-anchor="middle" fill="#E4E4E7" font-family="Segoe UI, Inter, sans-serif" font-size="11" font-weight="600">React</text>
+      </g>
+      <g transform="translate(288 0)">
+        <rect width="112" height="30" rx="15" fill="url(#pill)" stroke="#FFFFFF" stroke-opacity="0.1"/>
+        <text x="56" y="19.5" text-anchor="middle" fill="#E4E4E7" font-family="Segoe UI, Inter, sans-serif" font-size="11" font-weight="600">Windows</text>
+      </g>
+    </g>
+  </g>
+
+  <g transform="translate(930 180)">
+    <circle r="126" fill="#7C3AED" fill-opacity="0.2" filter="url(#blur)"/>
+    <circle r="104" stroke="#A78BFA" stroke-opacity="0.16"/>
+    <circle r="82" stroke="#A78BFA" stroke-opacity="0.12"/>
+    <circle r="60" fill="#120D1D" stroke="#A78BFA" stroke-opacity="0.35"/>
+    <path d="M-38 0C-20 0-13-29 2-29C17-29 22-15 22 0C22 15 17 29 2 29C-13 29-20 0-38 0Z" stroke="url(#mark)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="-38" cy="0" r="3.5" fill="#C4B5FD"/>
+    <circle cx="22" cy="0" r="3.5" fill="#C4B5FD"/>
+    <g transform="translate(-25 -130)">
+      <rect width="115" height="32" rx="10" fill="#0F0C16" fill-opacity="0.8" stroke="#FFFFFF" stroke-opacity="0.09"/>
+      <circle cx="16" cy="16" r="4" fill="#34D399"/>
+      <text x="28" y="20" fill="#A1A1AA" font-family="Segoe UI, Inter, sans-serif" font-size="10">sources live</text>
+    </g>
+    <g transform="translate(-18 98)">
+      <rect width="128" height="32" rx="10" fill="#0F0C16" fill-opacity="0.8" stroke="#FFFFFF" stroke-opacity="0.09"/>
+      <text x="12" y="20" fill="#C4B5FD" font-family="Segoe UI, Inter, sans-serif" font-size="10">explicit evidence</text>
+    </g>
+  </g>
+</svg>
